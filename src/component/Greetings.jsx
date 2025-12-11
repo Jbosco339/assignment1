@@ -8,7 +8,7 @@ function greeting(){
             <p style={{fontSize:'25px'}}>Elephants can't jump, they are the only mammals that physically cannot jump.</p>
             <h1 style={{color:'orange'}}>Greetings</h1>
             <p style={{fontSize:'20px'}}>Hello i wish this message meets you well.wishing you a peaceful and productive day ahead</p>
-            <h1>My Hobbies</h1>
+            <h1 style={{color: 'pink'}}>My Hobbies</h1>
             <ul style={{fontSize:'17px'}}>
                 <li>1. Coding</li>
                 <li>2. Reading</li>
